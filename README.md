@@ -7,7 +7,7 @@ Copyright © 2026 Yuki_Orita. Released under the MIT License.
 Current release: **v1.1.0**. The post-fix quality assessment is documented in
 [`QUALITY_AUDIT_REPORT.md`](QUALITY_AUDIT_REPORT.md).
 
-公式紹介ページ: [MCS Manager](https://studio-rizi.pages.dev/projects/mcs-manager/)
+公式紹介ページ: [MCS Manager](https://yukiorita.pages.dev/projects/mcs-manager/)
 
 ### v1.1.0 changes
 
